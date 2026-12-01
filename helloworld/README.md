@@ -1,6 +1,8 @@
-# helloword
+# helloworld
 
 Most Basic Flutter application.
+
+Run: `flutter pub get && flutter run`. Test: `flutter test`.
 
 ## Getting Started
 

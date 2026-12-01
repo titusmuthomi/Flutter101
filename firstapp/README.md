@@ -2,6 +2,8 @@
 
 First Flutter App
 
+Run: `flutter pub get && flutter run`. Test: `flutter test`.
+
 ## Getting Started
 
 This project is a starting point for a Flutter application.
