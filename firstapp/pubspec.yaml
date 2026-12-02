@@ -1,5 +1,5 @@
 name: firstapp
-description: First Flutter App
+description: Counter app with increment, decrement and reset.
 
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.

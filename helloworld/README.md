@@ -1,6 +1,8 @@
-# helloword
+# helloworld
 
-Most Basic Flutter application.
+Hello World app: type a name and press Greet; an empty name falls back to "World".
+
+Run: `flutter pub get && flutter run`. Test: `flutter test`.
 
 ## Getting Started
 

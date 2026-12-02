@@ -1,6 +1,8 @@
 # firstapp
 
-First Flutter App
+Counter app: increment, decrement (not below zero) and reset.
+
+Run: `flutter pub get && flutter run`. Test: `flutter test`.
 
 ## Getting Started
 
